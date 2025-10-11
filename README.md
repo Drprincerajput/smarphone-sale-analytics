@@ -1,15 +1,13 @@
 # Smartphone Sale Analytics with dbt and PostgreSQL
 
-Welcome to the Smartphone Sale Analytics project! This repository is a comprehensive, end-to-end demonstration of a modern data transformation pipeline built using dbt and PostgreSQL. It is designed as a portfolio piece to showcase best practices in analytics engineering.
+Welcome to the Smartphone Sale Analytics project! This repository is a comprehensive, end-to-end demonstration of a modern data transformation pipeline built using dbt and PostgreSQL.
 
-![dbt Lineage Graph](https://user-images.githubusercontent.com/16231464/193427928-2c26e11f-c0f2-4b68-9b78-43093392330b.png)
-*(Example dbt lineage graph)*
 
 ---
 
-## 📋 Project Overview
+## Project Overview
 
-This project simulates a real-world analytics workflow, transforming raw sales data into reliable, analysis-ready datasets. It covers the entire development lifecycle within dbt, from initial data loading to final documentation.
+This project is a real-world analytics workflow, transforming raw sales data into reliable, analysis-ready datasets. It covers the entire development lifecycle within dbt, from initial data loading to final documentation.
 
 **Key Features Demonstrated:**
 -   **Layered Data Modeling:** Using `staging` models for cleaning and `marts` models for business-level aggregation.
@@ -20,7 +18,7 @@ This project simulates a real-world analytics workflow, transforming raw sales d
 -   **Comprehensive Documentation:** Generating a full data catalog with descriptions, tests, and lineage information, including documenting downstream `exposures` like BI dashboards.
 -   **Version Control Hygiene:** A well-structured `.gitignore` file to keep the repository clean and professional.
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
@@ -91,9 +89,8 @@ Once set up, you can run the entire pipeline and view the documentation using th
     ```
     -   Navigate to `http://localhost:8080` in your browser to explore the full data lineage graph, model descriptions, and test results.
 
-## 📁 Project Structure
+## Project Structure
 
-.
 ├── analyses # Exploratory SQL queries
 ├── data # Raw source data (not committed in a real project)
 ├── dbt_packages # Packages installed by dbt deps
@@ -109,4 +106,3 @@ Once set up, you can run the entire pipeline and view the documentation using th
 
 ---
 
-This project was built as a guided learning exercise. Thank you for exploring it!
