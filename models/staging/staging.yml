@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_smartphone_sales
+    description: "Staging model for smartphone sales. Cleans and casts raw data."
+    columns:
+      - name: sale_id
+        description: "The unique identifier for each sale."
+        tests:
+          - not_null
+          - unique
+
+      - name: price_usd
+        description: "The price of the smartphone in USD."
+        tests:
+          - not_null
+          # This test ensures the price is never negative.
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"
+
+      - name: memory_ram_gb
+        description: "The RAM of the phone in GB."
+        tests:
+          - not_null
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"

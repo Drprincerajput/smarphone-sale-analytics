@@ -1,4 +1,21 @@
-
+# dbt-generated folders
 target/
 dbt_packages/
 logs/
+
+# Legacy dbt folders (good to have for older projects)
+dbt_modules/
+
+# Python virtual environment
+venv/
+*.pyc
+
+# IDE and OS-specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables - NEVER commit these
+.env
+

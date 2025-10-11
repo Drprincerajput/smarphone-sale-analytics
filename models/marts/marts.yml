@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: mart_smartphone_sales
+    description: '{{ doc("mart_smartphone_sales_docs") }}'
+    columns:
+      - name: brand
+        description: "The manufacturer of the smartphone (e.g., 'Apple', 'Samsung')."
+      - name: origin_country
+        description: "The country of origin for the brand. Sourced from the `brand_info` seed."
+      - name: sale_country
+        description: "The country where the sale took place."
+      - name: total_sales
+        description: "The total number of units sold for that brand in that country."
+      - name: total_revenue_usd
+        description: "The total revenue in USD for that brand in that country."
+      - name: total_revenue_eur
+        description: "The total revenue converted to EUR. The conversion rate is defined in the `convert_currency` macro."
+      - name: average_price_usd
+        description: "The average sale price in USD for that brand in that country."
+      - name: average_price_rs
+        description: "The average sale price converted to RS."
+
