@@ -2,7 +2,7 @@
 
 Welcome to the Smartphone Sale Analytics project! This repository is a comprehensive, end-to-end demonstration of a modern data transformation pipeline built using dbt and PostgreSQL.
 
-
+![Lineage Graph](images/lineage_graph.png)
 ---
 
 ## Project Overview
@@ -59,7 +59,7 @@ Follow these instructions to get a copy of the project up and running on your lo
     dbt seed
     ```
 
-## ⚙️ How to Run the Project
+## How to Run the Project
 
 Once set up, you can run the entire pipeline and view the documentation using these commands:
 
@@ -91,6 +91,7 @@ Once set up, you can run the entire pipeline and view the documentation using th
 
 ## Project Structure
 
+
 ├── analyses # Exploratory SQL queries
 ├── data # Raw source data (not committed in a real project)
 ├── dbt_packages # Packages installed by dbt deps
@@ -103,6 +104,10 @@ Once set up, you can run the entire pipeline and view the documentation using th
 ├── target # Compiled SQL and run artifacts (ignored by .gitignore)
 ├── tests # Custom singular data tests
 └── dbt_project.yml # The main configuration file for the project
-
+![Project Structure](images/project.png)
 ---
 
+## Database
+
+Like following image our Database show.
+![Database](images/database.png)
