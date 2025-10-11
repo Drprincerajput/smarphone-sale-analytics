@@ -91,19 +91,22 @@ Once set up, you can run the entire pipeline and view the documentation using th
 
 ## Project Structure
 
+```
+├── analyses         # Exploratory SQL queries
+├── data             # Raw source data (not committed in a real project)
+├── dbt_packages     # Packages installed by `dbt deps` (ignored)
+├── macros           # Custom, reusable Jinja macros
+├── models           # The core of the project
+│   ├── staging      # Models for cleaning and standardizing
+│   └── marts        # Business-facing, aggregated models
+├── seeds            # Static data files (lookup tables)
+├── snapshots        # Slowly Changing Dimension (SCD) configurations
+├── target           # Compiled SQL and run artifacts (ignored)
+├── tests            # Custom singular data tests
+└── dbt_project.yml  # The main configuration file for the project
+```
 
-├── analyses # Exploratory SQL queries
-├── data # Raw source data (not committed in a real project)
-├── dbt_packages # Packages installed by dbt deps
-├── macros # Custom, reusable Jinja macros
-├── models # The core of the project
-│ ├── staging # Models for cleaning and standardizing
-│ └── marts # Business-facing, aggregated models
-├── seeds # Static data files (lookup tables)
-├── snapshots # Slowly Changing Dimension (SCD) configurations
-├── target # Compiled SQL and run artifacts (ignored by .gitignore)
-├── tests # Custom singular data tests
-└── dbt_project.yml # The main configuration file for the project
+
 ![Project Structure](images/project.png)
 ---
 
